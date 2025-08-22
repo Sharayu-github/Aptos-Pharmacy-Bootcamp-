@@ -1,0 +1,15 @@
+[package]
+name = "Pharmaceutical-Cost-Transparency"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0xc7797280b6d556a2a2366cd1cc28a4e04b3e59b05c08d4be79ce8607dc4d1643"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
